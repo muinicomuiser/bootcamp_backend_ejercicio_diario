@@ -12,7 +12,11 @@ import { ApiBearerAuth } from '@nestjs/swagger';
 export class DiariosController {
   constructor(private readonly diariosService: DiariosService) {}
 
-  @RolesPermitidos(Roles.ADMIN)
+
+  // TO DO
+  // Endpoint de crear entrada de diario
+  // Aplica Guard de autenticación y autorización. Solo permite el ingreso al rol "usuario"
+  @RolesPermitidos(Roles.USUARIO)
   @UseGuards(AutenticacionGuard, AutorizacionGuard)
   @Post('entrada')
   async crearEntrada(@Body() crearEntradaDTO: CrearEntradaDTO, @Req() request) {

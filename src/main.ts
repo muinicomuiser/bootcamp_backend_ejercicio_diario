@@ -12,7 +12,7 @@ async function bootstrap() {
     }),
   );
   const config = new DocumentBuilder()
-    .setTitle('API de seguridad')
+    .setTitle('API de aplicación de diarios de vida')
     .setVersion('1.0.0')
     .addBearerAuth(
       {
