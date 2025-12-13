@@ -1,0 +1,9 @@
+services:
+  api-archivos:
+    image: 'node:22-alpine3.19'
+    volumes:
+      - .:/home/node/nest
+    working_dir: /home/node/nest
+    ports:
+      - '8080:${PORT}'
+    command: 'npm run start:dev'
